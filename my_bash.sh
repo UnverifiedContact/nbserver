@@ -15,6 +15,7 @@ if [ -f "$HOME/IS_MOBILE" ]; then
   source $PREFIX/etc/profile.d/start-services.sh
   sv-enable sshd
   sv-enable httpd
+  [ -f "$HOME/WHITE" ] && bash "$HOME/personal_scripts/2b_server.sh"
 
 else
 	alias python=python3
